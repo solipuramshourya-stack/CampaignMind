@@ -1,9 +1,9 @@
-# Generated projects (videos, storyboards)
-projects/
-
 # Environment and secrets
 .env
-.env.local
+.env.*
+**/.env
+**/.env.*
+!.env.example
 
 # Python
 __pycache__/
@@ -13,3 +13,19 @@ venv/
 *.egg-info/
 dist/
 build/
+
+# Node (CampaignMind frontend)
+node_modules/
+campaignmind/frontend/dist/
+
+# Runtime artifacts (uploaded images, generated mp4s, scripts, manifests)
+campaignmind/backend/app/var/
+campaignmind/backend/var/
+# Generated images mistakenly written to backend root during local runs
+campaignmind/backend/*.png
+campaignmind/backend/*.jpeg
+campaignmind/backend/*.jpg
+
+# OS metadata
+.DS_Store
+**/.DS_Store
